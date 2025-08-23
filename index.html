@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Finder</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>🏥 Hospital Finder</h1>
+    <div class="controls">
+      <select id="searchType">
+        <option value="">-- Select Service --</option>
+        <option value="hospital">Hospital</option>
+        <option value="ambulance">Ambulance</option>
+        <option value="medical">Medical Store</option>
+      </select>
+      <button onclick="searchNearby()">Search Nearby</button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <div id="map"></div>
+    <aside id="details">
+      <h2>Details</h2>
+      <div id="results"></div>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Hospital Finder | Built with ❤️
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <!-- Our JS -->
+  <script src="script.js"></script>
+</body>
+</html>
